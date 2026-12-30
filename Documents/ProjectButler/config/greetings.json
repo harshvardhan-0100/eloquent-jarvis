@@ -1,0 +1,67 @@
+{
+    "morning": [
+        {
+            "text": "Good morning, sir. I trust you slept well.",
+            "file": "audio/voice/morning/morning_01.mp3",
+            "weight": 1
+        },
+        {
+            "text": "A fresh start, sir. I trust we have a productive day ahead.",
+            "file": "audio/voice/morning/morning_02.mp3",
+            "weight": 1
+        },
+        {
+            "text": "Up and about rather early today, sir.",
+            "file": "audio/voice/morning/morning_03.mp3",
+            "weight": 1
+        }
+    ],
+    "afternoon": [
+        {
+            "text": "Good afternoon, sir. Everything appears to be in order.",
+            "file": "audio/voice/afternoon/afternoon_01.mp3",
+            "weight": 1
+        }, 
+        {
+            "text": "Welcome back, sir. Shall we resume?",
+            "file": "audio/voice/afternoon/afternoon_02.mp3",
+            "weight": 1
+        },
+        {
+            "text": "I trust the day has been treating you reasonably well.",
+            "file": "audio/voice/afternoon/afternoon_03.mp3",
+            "weight": 1
+        }
+    ],
+    "evening": [
+        {
+            "text": "Good evening, sir. Shall we get started?",
+            "file": "audio/voice/evening/evening_01.mp3",
+            "weight": 1
+        }
+    ],
+    "night": [
+        {
+            "text": "Working late tonight, sir? An interesting hour.",
+            "file": "audio/voice/night/night_01.mp3",
+            "weight": 1
+        },
+        {
+            "text": "Burning the midnight oil again, I see.",
+            "file": "audio/voice/night/night_02.mp3",
+            "weight": 1
+        }
+    ],
+    "remarks": [
+        {
+            "text": "Well, sir. I rather suspected you wouldn't stay away for long.",
+            "file": "audio/voice/remarks/remark_01.mp3",
+            "weight": 1
+        },
+        {
+            "text": "The workstation is ready. The rest, as always, is up to you.",
+            "file": "audio/voice/remarks/remark_02.mp3",
+            "weight": 1
+        }
+    ]
+}

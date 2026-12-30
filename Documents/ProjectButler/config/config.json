@@ -1,0 +1,13 @@
+
+{
+    "engine_sound_enabled": true,
+    "engine_sound": "audio/engine/911-start.wav",
+
+    "voice_enabled": true,
+    "remarks_probability": 0.25,
+
+    "audio_volume": 0.85,
+    "startup_delay": 3,
+
+    "avoid_consecutive_repeats": true
+}
